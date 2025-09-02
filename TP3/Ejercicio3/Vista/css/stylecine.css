@@ -1,0 +1,24 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: green;
+    margin: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+label{
+    color: cornflowerblue;
+    font-size: 2em;
+}
+.salida{
+    background-color: rgb(201, 235, 201);
+    width: 400px;
+    padding: 1.5%;
+    border-radius: 5px;
+    
+}
+
+.salida img {
+    max-width: 100%;
+    height:auto;
+}

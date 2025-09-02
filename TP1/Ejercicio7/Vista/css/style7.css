@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  padding: 40px;
+}
+
+form {
+  background-color: #fff;
+  width: 15%;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+input[type="text"]{
+  margin-top: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+input[type="submit"],a{
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #4285f4;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+select{
+    border-radius: 10px;
+}
+label.error{
+  color: red;
+  font-size: 0.9em;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+    <script src="./js/validador.js"></script>
+
+</head>
+<body class="bg-light d-flex justify-content-center align-items-center vh-100">
+  <div class="card p-5 shadow width: 350px">
+    <h3 class="text-center mb-4">Member Login</h3>
+    <form name="formLogin" id="formLogin" action="./action/verificaPass.php" method="post">
+      <div class="mb-3">
+        <label for="usuario" class="form-label">Usuario</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+          <input type="text" class="form-control" id="usuario" name="usuario" placeholder="Username">
+        </div>
+        <span class="text-danger" id="error-usuario"></span>
+      </div>
+      <div class="mb-3">
+        <label for="clave" class="form-label">Contraseña</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+          <input type="password" class="form-control" id="clave" name="clave" placeholder="Password">
+        </div>
+        <span class="text-danger" id="error-clave"></span>
+      </div>
+
+      <button type="submit" class="btn btn-success w-100">Login</button>
+    </form>
+  </div>
+</body>
+</html>
